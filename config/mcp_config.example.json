@@ -1,0 +1,28 @@
+{
+  "mcpServers": {
+    "kinocut": {
+      "command": "uvx",
+      "args": ["--from", "kinocut", "kino", "--mcp"]
+    },
+    "blender": {
+      "command": "uvx",
+      "args": ["mcp-for-blender"]
+    },
+    "manim-server": {
+      "command": "<PATH_TO_MANIM_VENV_PYTHON>",
+      "args": ["<PATH_TO_MANIM_MCP_SERVER>/src/manim_server.py"],
+      "env": {
+        "MANIM_EXECUTABLE": "<PATH_TO_MANIM_EXECUTABLE>"
+      }
+    },
+    "local-voice": {
+      "command": "<PATH_TO_LOCAL_VOICE_VENV_PYTHON>",
+      "args": ["<PATH_TO_LOCAL_VOICE_MCP>/server.py"]
+    },
+    "invideo": {
+      "command": "npx",
+      "args": ["-y", "mcp-remote", "https://mcp.invideo.io/mcp"],
+      "disabled": true
+    }
+  }
+}
