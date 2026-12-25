@@ -88,7 +88,7 @@ Then **restart/reload Google Antigravity** so the `video-creation-toolkit` plugi
 ## What Gets Installed
 
 ### Bundled Custom Skills (`skills/`)
-- **[`video-studio-director`](skills/video-studio-director/SKILL.md)** — Master auto-activating multi-skill orchestrator.
+- **[`video-studio-director`](skills/video-studio-director/SKILL.md)** — Master auto-activating multi-skill orchestrator (v2.0) with reusable `references/` blueprints (`Camera3D.tsx`, `FeatureCaptions.tsx`, `CursorAndRipple.tsx`, `audio_master_template.py`, and `studio-setup-guide.md`).
 - **[`code-film`](skills/code-film/SKILL.md)** — Deterministic 10–30s HTML/SVG/Canvas → MP4 workflow.
 - **[`blender-mcp`](skills/blender-mcp/SKILL.md)** — `bpy` scripting, lighting, camera flythroughs, and alpha compositing.
 
